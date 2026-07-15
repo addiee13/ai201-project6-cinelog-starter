@@ -58,11 +58,13 @@ Manual test steps:
 Local history after rewriting the branch onto `origin/main`:
 
 ```text
-d3d9e6a test: add watchlist service coverage
-30a66ad fix: sort watchlist by newest first
-d5b13b9 fix: prevent duplicate watchlist entries
-b2d8b6e fix: rename watchlist service function to add_to_watchlist
+bfb3325 fix: use session get for collection film lookup
+1e076b0 docs: add pr response for watchlist review
+658d778 test: add watchlist service coverage
+9bf8d0c fix: sort watchlist by newest first
+418248f fix: prevent duplicate watchlist entries
+a618d0a fix: rename watchlist service function to add_to_watchlist
 843ab85 feat: add watchlist model and endpoint
 ```
 
-`git log --oneline --merges origin/main..HEAD` produced no merge commits. The final docs commit adds this response document on top of the code/test commits.
+`git log --oneline --merges origin/main..HEAD` produced no merge commits. A final docs refresh commit may appear above this captured log to keep this section current after the commit-message rewrite.
